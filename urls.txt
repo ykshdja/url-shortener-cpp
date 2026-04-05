@@ -1,0 +1,7 @@
+test1Alias|https://www.swiggy.com/instamart/grocery?id=1000000000000000000](https://www.swiggy.com/instamart/grocery?id=1000000000000000000
+5|https://www.yatra.com/holidays/india-holidays/goa-holidays?destination=Goa&travelDate=10/05/2026&duration=4&rooms=1&adults=2](https://www.yatra.com/holidays/india-holidays/goa-holidays?destination=Goa&travelDate=10/05/2026&duration=4&rooms=1&adults=2
+7|ttps://aajtak.intoday.in/](https://aajtak.intoday.in/
+4|https://dir.indiamart.com/impcat/agriculture-farming.html?pos=1&src=dir&prds=true&callingCode=+91-11&mobile=9999999999](https://dir.indiamart.com/impcat/agriculture-farming.html?pos=1&src=dir&prds=true&callingCode=+91-11&mobile=9999999999
+2|https://www.snapdeal.com/products/home-appliances?sort=plrty&sd=desc&page=2](https://www.snapdeal.com/products/home-appliances?sort=plrty&sd=desc&page=2
+1|https://google.com
+6|ttps://www.indiatvnews.com/live-tv](https://www.indiatvnews.com/live-tv

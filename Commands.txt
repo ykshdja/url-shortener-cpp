@@ -1,0 +1,25 @@
+
+1. Compile
+g++ main.cpp -o server -pthread
+2. Run Server
+./server
+Output ==>
+Server running at http://localhost:8080
+
+=== FEATURES ===
+1. Shorten URL
+curl -X POST http://localhost:8080/shorten -d "https://google.com"
+output - short.ly/1
+
+2. CUSTOM ALIAS
+curl -X POST "http://localhost:8080/shorten?alias=yash" -d "PUT-LINK-HERE"
+
+3. LINK MANAGEMENT
+# List all links -
+curl http://localhost:8080/list
+# Search All Links
+curl "http://localhost:8080/search?query=google"
+# Delete
+curl -X DELETE http://localhost:8080/delete/yash
+# Verify Delete using list
+curl http://localhost:8080/list
